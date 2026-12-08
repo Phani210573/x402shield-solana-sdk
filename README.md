@@ -4,7 +4,7 @@ Autonomous Solana Rug-Pull Oracle &amp; Jito MEV-Protected Swap Relay via x402 P
 
 **x402Shield** is a pay-per-request HTTP 402 (`x402-solana`) security oracle and Jito-bundle protected execution relay built for autonomous Solana sniper bots, AI trading agents (ElizaOS, Solana Agent Kit, Rig), and MCP clients.
 
-- **Live Base URL:** `https://ngrok-free.dev`
+- **Live Base URL:** https://hypolithic-spagyric-kathline.ngrok-free.dev
 - **Network:** `solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp` (Solana Mainnet)
 - **Payment Settlement:** Instant USDC via Coinbase x402 Protocol (`@payai/facilitator`)
 - **On-Chain Discovery Beacon:** [`2Cb4QmRRku2Av7MHhV88Ht5SokqJLAjgARXxw7BAcB3oefztoDY1DcsY5TWc4waPoCndNC8dNJtkGRnaG33JZdL`](https://solscan.io)
